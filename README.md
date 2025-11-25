@@ -24,7 +24,7 @@ A modern, responsive eCommerce web application built with React for browsing and
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/eCommerce-WearMint.git
+git clone 
 cd eCommerce-WearMint
 ```
 
@@ -66,6 +66,3 @@ src/
 └── Assets/          # Images and static files
 ```
 
-## License
-
-This project is open source and available under the MIT License.
